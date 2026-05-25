@@ -33,11 +33,11 @@ with col1:
 with col2:
 	previous_scores = st.slider("Previous Scores", min_value=0, max_value=100, step=1)
 with col3:
-	extracurricular_label = st.selectbox("Activities", ["No", "Yes"])
+	extracurricular_label = st.selectbox("Extra Activities", ["No", "Yes"])
 with col4:
 	sleep_hours = st.slider("Sleep Hours", min_value=0, max_value=24, step=1)
 with col5:
-	question_papers = st.slider("Question Papers", min_value=0, max_value=100, step=1)
+	question_papers = st.slider("Question Papers Practiced", min_value=0, max_value=100, step=1)
 
 extracurricular = 1.0 if extracurricular_label == "Yes" else 0.0
 
